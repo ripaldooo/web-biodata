@@ -1,0 +1,73 @@
+body {
+      background: linear-gradient(to right, #e0f7fa, #e1bee7); /* gradasi warna lembut */
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 50px auto;
+      background-color: #ffffffcc;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #6a1b9a;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    img {
+      display: block;
+      margin: 20px auto;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      text-align: center;
+    }
+
+    ul li {
+      margin: 8px 0;
+      font-size: 17px;
+    }
+
+    a {
+      color: #4a148c;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      color: #d81b60;
+      text-decoration: underline;
+    }
+
+    h2 {
+      color: #4a148c;
+      text-align: center;
+      margin-top: 40px;
+    }
+    .sosial {
+  text-align: center;
+}
+
+.sosial h3 {
+  margin-top: 30px;
+  color: #2980b9;
+  font-size: 22px;
+}
